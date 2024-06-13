@@ -1,4 +1,4 @@
-# DRONEBIRD ICS運用マニュアル
+# DRONEBIRD ICS運用マニュアル DRAFT v0.1
 
 ## 序章
 - **目的**: マニュアルの目的と範囲
